@@ -1,0 +1,7 @@
+node_modules/
+dist/
+chores.db
+chores.db-shm
+chores.db-wal
+*.log
+.DS_Store
